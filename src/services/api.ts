@@ -3,8 +3,9 @@
  * Security: Token management, error handling, request interceptors
  */
 
-// Production API URL - points to VM
-const API_BASE_URL = "http://192.168.2.234:8000";
+// Production API URL - points to local deployment
+// Update this IP to match your system's IP address (currently: 192.168.43.116)
+const API_BASE_URL = "http://192.168.43.116:8000";
 
 // Security: Token storage (in production, use secure storage like Keychain/Keystore)
 let authToken: string | null = null;
